@@ -76,14 +76,14 @@ def login(users):
     password = input("Enter Password: ")
     if username not in users:
        print("Invalid Username")
-    return None
+       return None
     if users[username]["password"] == password:
         print("Login Successful!")
-    print(
-    "Welcome",
-    users[username]["name"]
-    )
-    return username
+        print(
+        "Welcome",
+        users[username]["name"]
+        )
+        return username
     print("Incorrect Password")
     return None
 # ========================================
@@ -123,8 +123,8 @@ class FileChatMessageHistory(BaseChatMessageHistory):
  # CLEAR CHAT HISTORY
  # ------------------------------------
     def clear(self):
-     with open(self.file_path,"w" ) as file:
-      json.dump([],file)
+        with open(self.file_path,"w" ) as file:
+            json.dump([],file)
 # ========================================
 # 7. CREATE OPENAI MODEL
 # ========================================

@@ -39,3 +39,4 @@ for i, vector in enumerate(vectors, start=1):
     print(f"dimentions: {vector[:5]}...")  # Display first 5 dimensions of the vector
 
 
+# --------------------------------------------------------------------------------

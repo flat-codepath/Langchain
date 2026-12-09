@@ -145,13 +145,13 @@ def save_session_history(session_id: str):
 # 7. WRAP AGENT WITH MESSAGE HISTORY
 # ==========================================
 
+
 agent_with_history = RunnableWithMessageHistory(
     agent,
     get_session_history,
     input_messages_key="messages",
     output_messages_key="messages",
 )
-
 
 # ==========================================
 # 8. CHAT LOOP
@@ -201,4 +201,3 @@ while True:
         print(f"\nError: {error}")
 
 print("\nChat ended.")
-```
